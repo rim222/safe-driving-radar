@@ -1,0 +1,22 @@
+# Données (licences : ne pas publier)
+data/
+*.zip
+# Poids des modèles (trop lourds -> GitHub Releases)
+*.pt
+*.pth
+*.onnx
+# Sorties générées
+runs/
+*.mp4
+*.avi
+*.mov
+events_*.csv
+tracks_*.csv
+resultats_*.csv
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+# Clés Kaggle (ne JAMAIS publier)
+kaggle.json
